@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Md. Ahsan Ullah Rokani — Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --ink:#10222a; --teal:#0b5d6b; --teal-dark:#0b3b46;
+    --paper:#f6f3ea; --line:#d8cfb8; --accent:#c4682f;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:var(--paper);color:var(--ink);}
+  .nav{position:sticky;top:0;z-index:50;background:var(--teal-dark);color:#fff;display:flex;gap:0;justify-content:center;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.15);}
+  .nav button{background:none;border:none;color:#cfe7ea;font-size:14px;letter-spacing:1px;text-transform:uppercase;padding:16px 28px;cursor:pointer;border-bottom:3px solid transparent;transition:.2s;}
+  .nav button.active{color:#fff;border-bottom-color:var(--accent);}
+  .nav button:hover{color:#fff;}
+  .page{display:none;max-width:1000px;margin:0 auto;padding:50px 24px 80px;}
+  .page.active{display:block;}
+
+  /* PAGE 1 */
+  .hero{display:flex;gap:40px;align-items:center;flex-wrap:wrap;}
+  .hero img{width:190px;height:190px;border-radius:14px;object-fit:cover;border:4px solid var(--teal-dark);box-shadow:0 8px 24px rgba(0,0,0,.18);}
+  .hero h1{font-size:34px;margin:0 0 6px;color:var(--teal-dark);font-family:Georgia,serif;}
+  .hero .role{font-size:17px;color:var(--teal);margin-bottom:14px;font-weight:600;}
+  .hero .meta{font-size:14px;color:#444;line-height:1.8;}
+  .hero .meta a{color:var(--accent);text-decoration:none;}
+  .badgebar{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+  .badgebar span{background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:20px;font-size:12.5px;color:var(--teal-dark);}
+  .summary{margin-top:36px;font-size:15.5px;line-height:1.75;border-left:4px solid var(--accent);padding-left:18px;color:#2a3439;}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;}
+  .card h3{margin:0 0 12px;color:var(--teal-dark);font-size:15px;text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--line);padding-bottom:8px;}
+  .card ul{margin:0;padding-left:18px;font-size:14px;line-height:1.7;}
+  .timeline-item{margin-bottom:14px;font-size:14px;}
+  .timeline-item b{color:var(--teal-dark);}
+  .timeline-item .org{color:#666;font-style:italic;font-size:13px;}
+
+  /* PAGE 2 */
+  .lead{font-size:15px;color:#444;margin-bottom:30px;max-width:760px;}
+  .cv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+  .cv-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.04);transition:.2s;}
+  .cv-card:hover{box-shadow:0 8px 22px rgba(0,0,0,.10);transform:translateY(-2px);}
+  .cv-card .flag{height:6px;background:var(--accent);}
+  .cv-card .body{padding:20px;}
+  .cv-card h3{margin:0 0 4px;color:var(--teal-dark);font-size:18px;}
+  .cv-card p.fmt{margin:0 0 16px;color:#777;font-size:13px;}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;}
+  .actions a{flex:1;text-align:center;padding:9px 6px;border-radius:7px;font-size:12.5px;text-decoration:none;font-weight:600;border:1px solid var(--teal);color:var(--teal-dark);min-width:70px;}
+  .actions a.view{background:#fff;}
+  .actions a.download{background:var(--teal-dark);color:#fff;border-color:var(--teal-dark);}
+  .actions a.email{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .actions a:hover{opacity:.85;}
+  footer{text-align:center;padding:30px;color:#999;font-size:12.5px;}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <button class="active" onclick="showPage(0,this)">Profile</button>
+  <button onclick="showPage(1,this)">CVs &amp; Cover Letters</button>
+</div>
+
+<!-- PAGE 1: PROFILE -->
+<section class="page active" id="page0">
+  <div class="hero">
+    <img src="pic1.png" alt="Md. Ahsan Ullah Rokani">
+    <div>
+      <h1>Md. Ahsan Ullah Rokani</h1>
+      <div class="role">Senior .NET Full Stack Developer | Technical Team Lead | 15+ Years</div>
+      <div class="meta">
+        📍 Cyberjaya, Selangor, Malaysia &nbsp;|&nbsp; ✉ <a href="mailto:arokoni@gmail.com">arokoni@gmail.com</a><br>
+        📞 +60 11-1156 1994 &nbsp;|&nbsp; WhatsApp +880 1991-796311<br>
+        🔗 <a href="https://www.linkedin.com/in/rokoni/" target="_blank">linkedin.com/in/rokoni</a> &nbsp;|&nbsp; Nationality: Bangladeshi
+      </div>
+      <div class="badgebar">
+        <span>C# / ASP.NET Core</span><span>Angular</span><span>SQL Server &amp; Oracle</span>
+        <span>Docker / CI-CD</span><span>ERP Systems</span><span>AI-Assisted Dev</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="summary">
+  Senior .NET Full Stack Developer &amp; Technical Team Lead with 15+ years of experience in ERP and enterprise
+  application development across manufacturing, RMG (garments), battery production, and finance sectors.
+  Expert in C#, ASP.NET Core, Angular, SQL Server, Oracle and PostgreSQL, with a track record of improving
+  system performance by up to 80%. Currently leading backend architecture at Intelligent ERP Limited
+  and completing a Master of Business Data Science at the University of Cyberjaya, Malaysia.
+  Creator of AppSec360, a DevSecOps maturity assessment platform.
+  </p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Career Highlights</h3>
+      <div class="timeline-item"><b>Team Specialist (Tech Lead)</b> — Intelligent ERP Limited <span class="org">Jan 2025 – Present</span></div>
+      <div class="timeline-item"><b>Senior Backend Developer (Remote)</b> — Appsec Co, Riyadh <span class="org">Feb – Apr 2026</span></div>
+      <div class="timeline-item"><b>Sr. Manager – ERP Development</b> — Panna Battery Limited <span class="org">Oct 2017 – Dec 2024</span></div>
+      <div class="timeline-item"><b>Manager (ERP)</b> — Yunusco (BD) Ltd. <span class="org">Aug 2015 – Oct 2017</span></div>
+      <div class="timeline-item"><b>Associate Manager</b> — BRAC IT Services (biTS) Ltd. <span class="org">Feb – Aug 2015</span></div>
+    </div>
+    <div class="card">
+      <h3>Education &amp; Certification</h3>
+      <ul>
+        <li><b>Master of Business Data Science</b> — University of Cyberjaya, Malaysia (Ongoing, Final Project)</li>
+        <li><b>BSc in Computer Science &amp; Engineering</b> — University of Development Alternative, Bangladesh, 2007 (CGPA 3.59/4.00)</li>
+        <li>General Member — Bangladesh Association of Software and Information Services (BASIS)</li>
+      </ul>
+      <h3 style="margin-top:18px;">Languages</h3>
+      <ul><li>Bangla (Native)</li><li>English (Professional)</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 2: CVs -->
+<section class="page" id="page1">
+  <h1 style="color:var(--teal-dark);font-family:Georgia,serif;">CVs &amp; Cover Letters by Country</h1>
+  <p class="lead">Each country-tailored CV and matching cover letter can be viewed in your browser, downloaded as a PDF,
+  or sent by email (opens your default mail app with the message pre-filled — please attach the downloaded PDF before sending).</p>
+
+  <div class="cv-grid">
+
+    <div class="cv-card"><div class="flag"></div><div class="body">
+      <h3>🇲🇾 Malaysia</h3><p class="fmt">Local industry-standard format · Student Pass status</p>
+      <div class="actions">
+        <a class="view" href="CV_Malaysia.pdf" target="_blank">View CV</a>
+        <a class="download" href="CV_Malaysia.pdf" download>Download</a>
+        <a class="email" href="mailto:?subject=Application%20-%20Md%20Ahsan%20Ullah%20Rokani&body=Dear%20Hiring%20Manager%2C%0A%0APlease%20find%20my%20CV%20and%20cover%20letter%20attached%20for%20your%20consideration.%20(Please%20attach%20CV_Malaysia.pdf%20%2B%20CoverLetter_Malaysia.pdf)%0A%0ARegards%2C%0AAhsan%20Rokani">Email</a>
+      </div>
+      <div class="actions" style="margin-top:8px;">
+        <a class="view" href="CoverLetter_Malaysia.pdf" target="_blank">View Letter</a>
+        <a class="download" href="CoverLetter_Malaysia.pdf" download>Download</a>
+      </div>
+    </div></div>
+
+    <div class="cv-card"><div class="flag"></div><div class="body">
+      <h3>🇪🇺 European Union</h3><p class="fmt">Europass-style format · Visa sponsorship noted</p>
+      <div class="actions">
+        <a class="view" href="CV_EU.pdf" target="_blank">View CV</a>
+        <a class="download" href="CV_EU.pdf" download>Download</a>
+        <a class="email" href="mailto:?subject=Application%20-%20Md%20Ahsan%20Ullah%20Rokani&body=Dear%20Sir%20or%20Madam%2C%0A%0APlease%20find%20my%20CV%20and%20cover%20letter%20attached.%20(Please%20attach%20CV_EU.pdf%20%2B%20CoverLetter_EU.pdf)%0A%0AYours%20faithfully%2C%0AAhsan%20Rokani">Email</a>
+      </div>
+      <div class="actions" style="margin-top:8px;">
+        <a class="view" href="CoverLetter_EU.pdf" target="_blank">View Letter</a>
+        <a class="download" href="CoverLetter_EU.pdf" download>Download</a>
+      </div>
+    </div></div>
+
+    <div class="cv-card"><div class="flag"></div><div class="body">
+      <h3>🇩🇪 Germany</h3><p class="fmt">German tabular Lebenslauf format (DE)</p>
+      <div class="actions">
+        <a class="view" href="CV_Germany.pdf" target="_blank">View CV</a>
+        <a class="download" href="CV_Germany.pdf" download>Download</a>
+        <a class="email" href="mailto:?subject=Bewerbung%20-%20Md%20Ahsan%20Ullah%20Rokani&body=Sehr%20geehrte%20Damen%20und%20Herren%2C%0A%0AAnbei%20sende%20ich%20Ihnen%20meinen%20Lebenslauf%20und%20mein%20Anschreiben.%20(Bitte%20CV_Germany.pdf%20%2B%20CoverLetter_Germany.pdf%20anh%C3%A4ngen)%0A%0AMit%20freundlichen%20Gr%C3%BC%C3%9Fen%2C%0AAhsan%20Rokani">Email</a>
+      </div>
+      <div class="actions" style="margin-top:8px;">
+        <a class="view" href="CoverLetter_Germany.pdf" target="_blank">View Letter</a>
+        <a class="download" href="CoverLetter_Germany.pdf" download>Download</a>
+      </div>
+    </div></div>
+
+    <div class="cv-card"><div class="flag"></div><div class="body">
+      <h3>🇧🇩 Bangladesh (Swadeshi)</h3><p class="fmt">Domestic Bangladesh job-application format</p>
+      <div class="actions">
+        <a class="view" href="CV_Bangladesh.pdf" target="_blank">View CV</a>
+        <a class="download" href="CV_Bangladesh.pdf" download>Download</a>
+        <a class="email" href="mailto:?subject=Application%20-%20Md%20Ahsan%20Ullah%20Rokani&body=Dear%20Sir%2FMadam%2C%0A%0APlease%20find%20my%20CV%20and%20cover%20letter%20attached.%20(Please%20attach%20CV_Bangladesh.pdf%20%2B%20CoverLetter_Bangladesh.pdf)%0A%0AThanking%20you%2C%0AAhsan%20Rokani">Email</a>
+      </div>
+      <div class="actions" style="margin-top:8px;">
+        <a class="view" href="CoverLetter_Bangladesh.pdf" target="_blank">View Letter</a>
+        <a class="download" href="CoverLetter_Bangladesh.pdf" download>Download</a>
+      </div>
+    </div></div>
+
+    <div class="cv-card"><div class="flag"></div><div class="body">
+      <h3>🇶🇦 Qatar</h3><p class="fmt">Gulf-region format · Relocation &amp; sponsorship ready</p>
+      <div class="actions">
+        <a class="view" href="CV_Qatar.pdf" target="_blank">View CV</a>
+        <a class="download" href="CV_Qatar.pdf" download>Download</a>
+        <a class="email" href="mailto:?subject=Application%20-%20Md%20Ahsan%20Ullah%20Rokani&body=Dear%20Hiring%20Manager%2C%0A%0APlease%20find%20my%20CV%20and%20cover%20letter%20attached.%20(Please%20attach%20CV_Qatar.pdf%20%2B%20CoverLetter_Qatar.pdf)%0A%0ABest%20regards%2C%0AAhsan%20Rokani">Email</a>
+      </div>
+      <div class="actions" style="margin-top:8px;">
+        <a class="view" href="CoverLetter_Qatar.pdf" target="_blank">View Letter</a>
+        <a class="download" href="CoverLetter_Qatar.pdf" download>Download</a>
+      </div>
+    </div></div>
+
+    <div class="cv-card"><div class="flag"></div><div class="body">
+      <h3>🇸🇦 Saudi Arabia</h3><p class="fmt">Gulf-region format · Iqama sponsorship ready</p>
+      <div class="actions">
+        <a class="view" href="CV_SaudiArabia.pdf" target="_blank">View CV</a>
+        <a class="download" href="CV_SaudiArabia.pdf" download>Download</a>
+        <a class="email" href="mailto:?subject=Application%20-%20Md%20Ahsan%20Ullah%20Rokani&body=Dear%20Hiring%20Manager%2C%0A%0APlease%20find%20my%20CV%20and%20cover%20letter%20attached.%20(Please%20attach%20CV_SaudiArabia.pdf%20%2B%20CoverLetter_SaudiArabia.pdf)%0A%0ABest%20regards%2C%0AAhsan%20Rokani">Email</a>
+      </div>
+      <div class="actions" style="margin-top:8px;">
+        <a class="view" href="CoverLetter_SaudiArabia.pdf" target="_blank">View Letter</a>
+        <a class="download" href="CoverLetter_SaudiArabia.pdf" download>Download</a>
+      </div>
+    </div></div>
+
+  </div>
+</section>
+
+<footer>Md. Ahsan Ullah Rokani &nbsp;·&nbsp; arokoni@gmail.com &nbsp;·&nbsp; Cyberjaya, Malaysia</footer>
+
+<script>
+function showPage(i, btn){
+  document.querySelectorAll('.page').forEach((p,idx)=>p.classList.toggle('active', idx===i));
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
